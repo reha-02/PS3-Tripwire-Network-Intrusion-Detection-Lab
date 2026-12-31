@@ -1,0 +1,7 @@
+2026-11-21T05:35:24.246337+00:00 bff3b61fc42d root: SSH_LOG_TEST
+2026-11-21T05:35:40.678694+00:00 bff3b61fc42d sshd[1077]: Accepted password for labuser from 172.18.0.3 port 54312 ssh2
+2026-11-21T05:35:40.679853+00:00 bff3b61fc42d sshd[1077]: pam_unix(sshd:session): session opened for user labuser(uid=1001) by labuser(uid=0)
+2026-11-21T05:35:40.680736+00:00 bff3b61fc42d sshd[1077]: pam_systemd(sshd:session): Failed to connect to system bus: No such file or directory
+2026-11-21T05:35:40.739520+00:00 bff3b61fc42d sshd[1088]: Received disconnect from 172.18.0.3 port 54312:11: disconnected by user
+2026-11-21T05:35:40.739648+00:00 bff3b61fc42d sshd[1088]: Disconnected from user labuser 172.18.0.3 port 54312
+2026-11-21T05:35:40.741083+00:00 bff3b61fc42d sshd[1077]: pam_unix(sshd:session): session closed for user labuser

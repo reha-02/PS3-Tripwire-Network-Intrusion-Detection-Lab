@@ -1,0 +1,5 @@
+Attack Type,MITRE ATT&CK ID,Detection Rule,Attack Alerts,Baseline Alerts,Result,Evidence
+Port Scan,T1046,Suricata PS3 Possible Port Scan,2,0,Detected,ps3-traffic.pcap
+SSH Password Guessing,T1110.001,Python host-log detector (5 failures/60s),1,0,Detected,"ssh-bruteforce-auth.log; ssh-benign-auth.log"
+SMB ADMIN$ Access,T1021.002,Suricata PS3 SMB ADMIN$ Share Access,1,0,Detected,admin-test.pcap
+FFUF Web Scanning,T1595.003,Suricata PS3 FFUF Web Wordlist Scanning,6,0,Detected,ps3-traffic.pcap

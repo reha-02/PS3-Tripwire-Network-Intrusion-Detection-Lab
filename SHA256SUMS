@@ -1,0 +1,17 @@
+b9d3b4740d2406bc82739a17b5a62629cc5039049600336e8daeebbd831bc664  ./configuration/docker-compose.yml
+3aea973e1f91f547f3df1cd9533ee8faf9fc786470dcbf7902729a8fcb57e716  ./configuration/victim/Dockerfile
+a53f2542f7a1420be716cf7c31f714151b38f3b0baf40cf5430304689192889c  ./configuration/web-words.txt
+afb9b7f0fc21b24145ed3d83f95e7a4ae7b81f532ba872ebca2aa0bb681fde2a  ./dashboard/app.py
+f3b85b253aefa6d96d791ad0ea21b42c3cc4ae82458b54a2ce42a49c892797f1  ./logs/admin-eve.json
+b0a7e42c3d1a763a38957f1872b6b5b6eeb2a4f4852a6566fd0c9e8be9edca27  ./logs/attack-eve.json
+0da4de30e0c746b709b85f6417e05ba69b73b26a844732024a21aa4868000139  ./logs/baseline-eve.json
+8cd01dc1cd52ab700660a72cb2d4947828faca4a6166c5ce08f9fe85ab0b6d85  ./logs/ssh-benign-auth.log
+aa5a5d5662b040157778a1d5d8fa836cf97cff0e9b9d9a171f19f9bcffb584ae  ./logs/ssh-bruteforce-auth.log
+40eda9f666208a10a1d67c2e86cb47f824abc66b239da9aee8768c662ceb62d9  ./pcaps/admin-test.pcap
+01660f93bb52685ce1c7d4dda881dec3df1cb44deaf8cd076510f007c4918bb7  ./pcaps/ps3-benign-baseline-10min.pcap
+06492c1ded435a27ae4134e03a3800176f0ea0d8dba30a746e563ad449336636  ./pcaps/ps3-benign-baseline-ssh.pcap
+76bbaec91f2e2dbd9658677286f3c95b732d8343e2f6ec14e341355e3527bb20  ./pcaps/ps3-traffic.pcap
+1615e493ec392a051153b03f75fcfdb2be6dca1be89a5a822f8c5052b855ea75  ./report/detection-report.md
+132b7941b020e370d60f432e7d543446f8e25b2aae985788168e3ff6a50d7f2c  ./report/detection-results.csv
+daa4851835f9ab824ae640666817fa9e55f58cc9f389de96909dc377b724fc86  ./rules/custom.rules
+5201709934bf9bb3e0f55541abe378c684115cd3e5f1ddec026bdfad51612f94  ./scripts/detect_ssh_bruteforce.py

@@ -1,0 +1,34 @@
+
+services:
+  web:
+    image: nginx:alpine
+    container_name: lab-web
+    ports:
+      - "8080:80"
+    networks:
+      - hackathon-net
+
+  client:
+    image: nicolaka/netshoot
+    container_name: lab-client
+    command: sleep infinity
+    networks:
+      - hackathon-net
+
+  monitor:
+    image: nicolaka/netshoot
+    container_name: lab-monitor
+    command: sleep infinity
+    networks:
+      - hackathon-net
+
+  victim:
+    build: ./victim
+    container_name: lab-victim
+    command: /bin/bash -c "service smbd start && service ssh start && tail -f /dev/null"
+    networks:
+      - hackathon-net
+
+networks:
+  hackathon-net:
+    driver: bridge
